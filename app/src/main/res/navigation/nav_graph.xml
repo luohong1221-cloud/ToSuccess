@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_day">
+
+    <!-- 天系统 -->
+    <fragment
+        android:id="@+id/navigation_day"
+        android:name="com.example.todo.ui.day.DayFragment"
+        android:label="@string/nav_day"
+        tools:layout="@layout/fragment_task_list" />
+
+    <!-- 周系统 -->
+    <fragment
+        android:id="@+id/navigation_week"
+        android:name="com.example.todo.ui.week.WeekFragment"
+        android:label="@string/nav_week"
+        tools:layout="@layout/fragment_task_list" />
+
+    <!-- 月系统 -->
+    <fragment
+        android:id="@+id/navigation_month"
+        android:name="com.example.todo.ui.month.MonthFragment"
+        android:label="@string/nav_month"
+        tools:layout="@layout/fragment_task_list" />
+
+    <!-- 年系统 -->
+    <fragment
+        android:id="@+id/navigation_year"
+        android:name="com.example.todo.ui.year.YearFragment"
+        android:label="@string/nav_year"
+        tools:layout="@layout/fragment_task_list" />
+
+    <!-- 任务详情 -->
+    <fragment
+        android:id="@+id/taskDetailFragment"
+        android:name="com.example.todo.ui.common.TaskDetailFragment"
+        android:label="@string/task_detail"
+        tools:layout="@layout/fragment_task_detail">
+        <argument
+            android:name="taskId"
+            app:argType="long" />
+    </fragment>
+
+    <!-- 统计 -->
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.example.todo.ui.stats.StatsFragment"
+        android:label="@string/stats"
+        tools:layout="@layout/fragment_stats" />
+
+    <!-- 回收站 -->
+    <fragment
+        android:id="@+id/trashFragment"
+        android:name="com.example.todo.ui.trash.TrashFragment"
+        android:label="@string/trash"
+        tools:layout="@layout/fragment_trash" />
+
+    <!-- 搜索 -->
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.example.todo.ui.search.SearchFragment"
+        android:label="@string/search"
+        tools:layout="@layout/fragment_search" />
+
+    <!-- 设置 -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.todo.ui.settings.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+</navigation>

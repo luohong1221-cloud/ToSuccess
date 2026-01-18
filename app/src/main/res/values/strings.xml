@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">ToSuccess</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_day">日</string>
+    <string name="nav_week">周</string>
+    <string name="nav_month">月</string>
+    <string name="nav_year">年</string>
+
+    <!-- 页面标题 -->
+    <string name="task_detail">任务详情</string>
+    <string name="stats">统计</string>
+    <string name="trash">回收站</string>
+    <string name="search">搜索</string>
+    <string name="settings">设置</string>
+    <string name="add_task">添加任务</string>
+    <string name="edit_task">编辑任务</string>
+
+    <!-- 任务相关 -->
+    <string name="task_title_hint">任务标题</string>
+    <string name="task_note_hint">备注（可选）</string>
+    <string name="priority">优先级</string>
+    <string name="priority_none">无</string>
+    <string name="priority_low">低</string>
+    <string name="priority_medium">中</string>
+    <string name="priority_high">高</string>
+    <string name="due_date">截止日期</string>
+    <string name="reminder">提醒</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="restore">恢复</string>
+
+    <!-- 操作 -->
+    <string name="complete">完成</string>
+    <string name="undo">撤销</string>
+    <string name="task_completed">任务已完成</string>
+    <string name="task_deleted">任务已删除</string>
+    <string name="task_restored">任务已恢复</string>
+    <string name="empty_trash">清空回收站</string>
+    <string name="empty_trash_confirm">确定要永久删除回收站中的所有任务吗？</string>
+    <string name="trash_emptied">回收站已清空</string>
+    <string name="trash_task_actions">要如何处理该任务？</string>
+    <string name="delete_forever">永久删除</string>
+
+    <!-- 空状态 -->
+    <string name="no_tasks">暂无任务</string>
+    <string name="no_completed_tasks">暂无已完成任务</string>
+    <string name="trash_empty">回收站为空</string>
+    <string name="no_search_results">未找到匹配的任务</string>
+    <string name="search_hint">搜索当前系统任务</string>
+
+    <!-- 统计 -->
+    <string name="tasks_created">创建</string>
+    <string name="tasks_completed">完成</string>
+    <string name="tasks_deleted">删除</string>
+    <string name="today_stats">今日统计</string>
+    <string name="week_stats">本周统计</string>
+    <string name="pending">待办</string>
+    <string name="completion_rate">完成率</string>
+
+    <!-- 设置 -->
+    <string name="theme">主题</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="list_density">列表密度</string>
+    <string name="density_comfortable">舒适</string>
+    <string name="density_compact">紧凑</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+    <string name="version_format">版本：%s</string>
+
+    <!-- 系统描述 -->
+    <string name="day_system_desc">管理日常任务</string>
+    <string name="week_system_desc">规划周目标</string>
+    <string name="month_system_desc">制定月计划</string>
+    <string name="year_system_desc">设定年度里程碑</string>
+
+    <!-- 显示/隐藏已完成 -->
+    <string name="show_completed">显示已完成</string>
+    <string name="hide_completed">隐藏已完成</string>
+
+    <!-- 其他 -->
+    <string name="pinned">已置顶</string>
+    <string name="show_more_options">更多选项</string>
+    <string name="hide_options">收起选项</string>
+    <string name="today">今天</string>
+    <string name="tomorrow">明天</string>
+    <string name="overdue">已过期</string>
+    <string name="confirm">确定</string>
+    <string name="ok">好的</string>
+    <string name="created_at_format">创建于：%s</string>
+    <string name="updated_at_format">更新于：%s</string>
+    <string name="delete_task_confirm">确定要删除此任务吗？</string>
+</resources>
